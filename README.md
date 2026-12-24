@@ -1,11 +1,39 @@
-# IdeaPad Conservation Mode
+<p align="center">
+  <img src="assets/icon-256.png" width="96" alt="Conservation Mode icon">
+</p>
 
-A small app to turn **battery Conservation Mode** on or off on Lenovo IdeaPad laptops, on both **Windows** and **Linux**.
-It changes the same firmware setting as Lenovo Vantage: when ON, the battery stops charging at about 60% to extend its lifespan.
+<h1 align="center">IdeaPad Conservation Mode</h1>
+
+<p align="center">
+  Turn <b>battery Conservation Mode</b> on or off on Lenovo IdeaPad laptops, without Lenovo Vantage.<br>
+  When it is on, the battery stops charging at about 60% to extend its lifespan.
+</p>
+
+<p align="center">
+  <a href="https://github.com/richardyusan/ideapad-conservation-mode/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/richardyusan/ideapad-conservation-mode"></a>
+  <a href="https://github.com/richardyusan/ideapad-conservation-mode/actions/workflows/build.yml"><img alt="Build" src="https://github.com/richardyusan/ideapad-conservation-mode/actions/workflows/build.yml/badge.svg"></a>
+  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-blue"></a>
+  <img alt="platform: Windows | Linux" src="https://img.shields.io/badge/platform-Windows%20%7C%20Linux-0078D6">
+  <img alt="GNOME: 45–50" src="https://img.shields.io/badge/GNOME-45%E2%80%9350-4A86CF?logo=gnome&logoColor=white">
+</p>
+
+<p align="center">
+  <a href="#download">Download</a> ·
+  <a href="#usage">Usage</a> ·
+  <a href="#ubuntu--gnome-quick-settings-toggle">GNOME toggle</a> ·
+  <a href="#command-line">Command line</a> ·
+  <a href="#how-it-works">How it works</a> ·
+  <a href="#building-from-source">Build</a>
+</p>
 
 | Linux | Windows |
 |---|---|
 | ![Linux](docs/screenshot-linux.png) | ![Windows](docs/screenshot-windows.png) |
+
+- **The same firmware setting as Lenovo Vantage**, sent straight to the laptop's embedded controller.
+- **Windows:** one file, no installer and no admin rights.
+- **Linux:** a GTK app, a GNOME Quick Settings toggle that needs no password, and a small service that keeps your choice after a restart.
+- **Scriptable:** `ConservationMode status | on | off` on both systems.
 
 ## Download
 
@@ -98,6 +126,15 @@ install.sh                      Linux per-user installer
 packaging/build-deb.sh          Builds the .deb package from dist/ConservationMode
 gnome-extension/                GNOME Quick Settings toggle, root helper and polkit policy
 ```
+
+## More tools like this
+
+| Project | What it does | Runs on |
+|---|---|---|
+| [ideapad-14alc6-toolkit](https://github.com/richardyusan/ideapad-14alc6-toolkit) | Conservation Mode, fan control and a list of what keeps the laptop awake, in one app | Windows |
+| [ideapad-fan-control](https://github.com/richardyusan/ideapad-fan-control) | Set the cooling fan speed: automatic, manual or dust cleaning | Linux, Windows |
+| [ideapad-linux-wifi-powersave-settings](https://github.com/richardyusan/ideapad-linux-wifi-powersave-settings) | Fix Wi-Fi dropouts: power save, connection timeouts, Realtek workarounds | Linux |
+| [monitor-sleep-blockers](https://github.com/richardyusan/monitor-sleep-blockers) | See which apps stop the computer from sleeping | Linux |
 
 ## Disclaimer
 
